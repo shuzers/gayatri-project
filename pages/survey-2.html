@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey — Awareness · Climate Pulse</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+
+  <div class="loading-overlay hidden">
+    <div class="spinner"></div>
+    <p class="loading-text">Saving…</p>
+  </div>
+
+  <nav class="global-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="logo-mark">🌍</div>
+      <span>Climate Pulse</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../pages/awareness.html">Climate Facts</a></li>
+      <li><a href="../pages/causes.html">Causes</a></li>
+      <li><a href="../pages/impacts.html">Impacts</a></li>
+      <li><a href="../pages/solutions.html">Solutions</a></li>
+    </ul>
+  </nav>
+
+  <div class="survey-progress-bar">
+    <div class="survey-progress-fill" style="width: 20%"></div>
+  </div>
+
+  <div class="page-wrapper">
+    <div class="survey-container">
+
+      <div class="survey-header">
+        <div class="survey-step-badge">Step 2 of 5 · Awareness</div>
+        <h2>What do you know about <em>climate change?</em></h2>
+        <p>This section explores your awareness — there are no right or wrong answers. Just tell us what you honestly
+          know and believe.</p>
+      </div>
+
+      <form class="survey-form" id="survey-form-2" novalidate>
+
+        <!-- Q1: Have you heard -->
+        <div class="q-card" data-required="heard_climate_change">
+          <div class="q-number">Q1 / 5</div>
+          <div class="q-label">Before today, how much had you heard about climate change? <span
+              class="q-required">*</span></div>
+          <div class="options-grid" data-required="heard_climate_change">
+            <div class="option-item">
+              <input type="radio" name="heard_climate_change" id="heard_a" value="never">
+              <label for="heard_a"><span class="option-check"></span> I had never heard of it</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="heard_climate_change" id="heard_b" value="heard_a_little">
+              <label for="heard_b"><span class="option-check"></span> I had heard of it but knew very little</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="heard_climate_change" id="heard_c" value="heard_some">
+              <label for="heard_c"><span class="option-check"></span> I was somewhat familiar with the topic</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="heard_climate_change" id="heard_d" value="well_informed">
+              <label for="heard_d"><span class="option-check"></span> I was well-informed about it</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="heard_climate_change" id="heard_e" value="expert">
+              <label for="heard_e"><span class="option-check"></span> I follow it closely / have expert-level
+                knowledge</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q2: Primary info source -->
+        <div class="q-card" data-required="primary_info_source">
+          <div class="q-number">Q2 / 5</div>
+          <div class="q-label">Where do you primarily get your information about climate change? <span
+              class="q-required">*</span></div>
+          <div class="options-grid" data-required="primary_info_source">
+            <div class="option-item">
+              <input type="radio" name="primary_info_source" id="src_a" value="social_media">
+              <label for="src_a"><span class="option-check"></span> 📱 Social media (Instagram, TikTok,
+                X/Twitter)</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="primary_info_source" id="src_b" value="news_outlets">
+              <label for="src_b"><span class="option-check"></span> 📰 Online news outlets</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="primary_info_source" id="src_c" value="tv_radio">
+              <label for="src_c"><span class="option-check"></span> 📺 Television / radio</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="primary_info_source" id="src_d" value="scientific_journals">
+              <label for="src_d"><span class="option-check"></span> 📚 Scientific journals / academic sources</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="primary_info_source" id="src_e" value="school_university">
+              <label for="src_e"><span class="option-check"></span> 🏫 School or university</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="primary_info_source" id="src_f" value="friends_family">
+              <label for="src_f"><span class="option-check"></span> 👥 Friends, family, or community</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="primary_info_source" id="src_g" value="government">
+              <label for="src_g"><span class="option-check"></span> 🏛️ Government or official sources</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="primary_info_source" id="src_h" value="dont_follow">
+              <label for="src_h"><span class="option-check"></span> I don't actively follow climate news</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q3: Multiple sources (checkbox) -->
+        <div class="q-card">
+          <div class="q-number">Q3 / 5</div>
+          <div class="q-label">Which other sources do you also use? <span
+              style="font-weight:400; color:var(--text-muted);">(select all that apply)</span></div>
+          <div class="q-hint">Optional — choose as many as you like</div>
+          <div class="options-grid cols-2">
+            <div class="option-item">
+              <input type="checkbox" name="info_sources_multiple" id="ms_a" value="podcasts">
+              <label for="ms_a"><span class="option-check"></span> Podcasts</label>
+            </div>
+            <div class="option-item">
+              <input type="checkbox" name="info_sources_multiple" id="ms_b" value="documentaries">
+              <label for="ms_b"><span class="option-check"></span> Documentaries / films</label>
+            </div>
+            <div class="option-item">
+              <input type="checkbox" name="info_sources_multiple" id="ms_c" value="books">
+              <label for="ms_c"><span class="option-check"></span> Books / magazines</label>
+            </div>
+            <div class="option-item">
+              <input type="checkbox" name="info_sources_multiple" id="ms_d" value="ngos">
+              <label for="ms_d"><span class="option-check"></span> NGOs / charities</label>
+            </div>
+            <div class="option-item">
+              <input type="checkbox" name="info_sources_multiple" id="ms_e" value="youtube">
+              <label for="ms_e"><span class="option-check"></span> YouTube creators</label>
+            </div>
+            <div class="option-item">
+              <input type="checkbox" name="info_sources_multiple" id="ms_f" value="workplace">
+              <label for="ms_f"><span class="option-check"></span> Workplace / employer</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q4: Trust in scientists (Likert) -->
+        <div class="q-card" data-required="trust_scientists">
+          <div class="q-number">Q4 / 5</div>
+          <div class="q-label">How much do you trust climate scientists? <span class="q-required">*</span></div>
+          <div class="likert-labels">
+            <span>Not at all</span>
+            <span>Completely</span>
+          </div>
+          <div class="likert-scale" data-required="trust_scientists">
+            <div class="likert-item">
+              <input type="radio" name="trust_scientists" id="ts_1" value="1">
+              <label for="ts_1">1</label>
+            </div>
+            <div class="likert-item">
+              <input type="radio" name="trust_scientists" id="ts_2" value="2">
+              <label for="ts_2">2</label>
+            </div>
+            <div class="likert-item">
+              <input type="radio" name="trust_scientists" id="ts_3" value="3">
+              <label for="ts_3">3</label>
+            </div>
+            <div class="likert-item">
+              <input type="radio" name="trust_scientists" id="ts_4" value="4">
+              <label for="ts_4">4</label>
+            </div>
+            <div class="likert-item">
+              <input type="radio" name="trust_scientists" id="ts_5" value="5">
+              <label for="ts_5">5</label>
+            </div>
+            <div class="likert-item">
+              <input type="radio" name="trust_scientists" id="ts_6" value="6">
+              <label for="ts_6">6</label>
+            </div>
+            <div class="likert-item">
+              <input type="radio" name="trust_scientists" id="ts_7" value="7">
+              <label for="ts_7">7</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q5: Self-assessed understanding -->
+        <div class="q-card" data-required="understanding_level">
+          <div class="q-number">Q5 / 5</div>
+          <div class="q-label">How would you rate your own understanding of climate science? <span
+              class="q-required">*</span></div>
+          <div class="options-grid" data-required="understanding_level">
+            <div class="option-item">
+              <input type="radio" name="understanding_level" id="ul_1" value="none">
+              <label for="ul_1"><span class="option-check"></span> No understanding at all</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="understanding_level" id="ul_2" value="basic">
+              <label for="ul_2"><span class="option-check"></span> Basic awareness of the issue</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="understanding_level" id="ul_3" value="moderate">
+              <label for="ul_3"><span class="option-check"></span> Moderate understanding of causes and effects</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="understanding_level" id="ul_4" value="good">
+              <label for="ul_4"><span class="option-check"></span> Good understanding including some science</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="understanding_level" id="ul_5" value="expert">
+              <label for="ul_5"><span class="option-check"></span> Expert-level understanding</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="survey-nav">
+          <a href="survey-1.html" class="btn-nav-prev">← Back</a>
+          <button type="button" class="btn-nav-next" id="next-btn">
+            Continue to Page 3
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <script src="../survey.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      SurveyState.load();
+      SurveyState.setPage(2);
+      const form = document.getElementById('survey-form-2');
+      FormUtils.restoreValues(form, SurveyState.data);
+
+      document.getElementById('next-btn').addEventListener('click', () => {
+        if (FormUtils.validatePage(form)) {
+          const data = FormUtils.collectPage(form);
+          Object.entries(data).forEach(([k, v]) => SurveyState.set(k, v));
+          window.location.href = 'survey-3.html';
+        }
+      });
+
+      document.querySelectorAll('.q-card').forEach(card => {
+        card.addEventListener('change', () => card.classList.remove('error'));
+      });
+    });
+    const style = document.createElement('style');
+    style.textContent = `.q-card.error { border-color: var(--coral) !important; box-shadow: 0 0 0 4px rgba(230,57,70,0.08); } .q-card.error .q-label { color: var(--coral); }`;
+    document.head.appendChild(style);
+  </script>
+</body>
+
+</html>

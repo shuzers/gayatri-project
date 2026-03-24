@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climate Facts & Awareness · Climate Pulse</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+
+  <nav class="global-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="logo-mark">🌍</div><span>Climate Pulse</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="awareness.html" class="active">Climate Facts</a></li>
+      <li><a href="causes.html">Causes</a></li>
+      <li><a href="impacts.html">Impacts</a></li>
+      <li><a href="solutions.html">Solutions</a></li>
+      <li><a href="survey-1.html" class="nav-cta">Take Survey →</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <!-- HERO -->
+    <div class="awareness-hero">
+      <div class="eyebrow">Climate Facts · Awareness</div>
+      <h1>The state of our <em>climate</em> in 2024</h1>
+      <p>Grounded in the latest science from the IPCC, NASA, NOAA, and WMO — here is what we know about where our planet
+        stands.</p>
+      <div style="margin-top:2rem;">
+        <a href="survey-1.html" class="btn-primary" style="background:var(--sage);color:var(--earth);">Take the Survey
+          →</a>
+      </div>
+    </div>
+
+    <!-- KEY NUMBERS -->
+    <section class="section" style="background: white;">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">The Numbers</div>
+        <h2 class="section-title">Hard facts about a <em>warming world</em></h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <div class="num red" data-counter="1.45">0</div>
+          <div class="lbl">°C — global average temperature rise above pre-industrial levels in 2023. The warmest year in
+            recorded history.</div>
+          <div class="src">World Meteorological Organization · 2024</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="num" data-counter="421">0</div>
+          <div class="lbl">ppm CO₂ concentration in the atmosphere — the highest in at least 3 million years of Earth's
+            history.</div>
+          <div class="src">NOAA Global Monitoring Laboratory · 2024</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="num blue" data-counter="3.7">0</div>
+          <div class="lbl">mm/year — current rate of sea level rise. The rate has more than doubled since the 1990s.
+          </div>
+          <div class="src">NASA Sea Level Change · 2024</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="num amber" data-counter="97">0</div>
+          <div class="lbl">% of actively publishing climate scientists agree that human activities are the dominant
+            cause of recent warming.</div>
+          <div class="src">Cook et al., Environmental Research Letters</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="num red" data-counter="1.5">0</div>
+          <div class="lbl">°C — the Paris Agreement target. We may breach this threshold within the next decade at
+            current emissions rates.</div>
+          <div class="src">IPCC Sixth Assessment Report · 2023</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="num" data-counter="36">0</div>
+          <div class="lbl">billion tonnes of CO₂ emitted globally in 2023 — a new record. China, USA, and India are the
+            top emitters.</div>
+          <div class="src">Global Carbon Project · 2023</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMPERATURE CHART -->
+    <section class="section" style="background:var(--sky);">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Historical Data</div>
+        <h2 class="section-title">The temperature <em>trend</em></h2>
+        <p class="section-subtitle">Global average temperature anomaly relative to the 1850–1900 baseline. The upward
+          trend is unmistakable.</p>
+      </div>
+      <div class="temp-chart-wrap reveal" style="max-width:800px;margin:0 auto;">
+        <div class="temp-chart-title">Global Temperature Anomaly (°C above 1850–1900 baseline)</div>
+        <div class="bar-chart" id="temp-chart"></div>
+        <div
+          style="display:flex;justify-content:space-between;margin-top:0.5rem;font-size:0.7rem;color:var(--text-muted);font-family:'DM Mono',monospace;">
+          <span>1980</span><span>1990</span><span>2000</span><span>2010</span><span>2020</span><span>2023</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABS: What is happening -->
+    <section class="section">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Key Issues</div>
+        <h2 class="section-title">What is <em>actually happening</em></h2>
+      </div>
+
+      <div class="tabs-container reveal">
+        <div class="tab-nav">
+          <button class="tab-btn active" data-tab="tab-ice">🧊 Ice & Sea Level</button>
+          <button class="tab-btn" data-tab="tab-extreme">🌪 Extreme Weather</button>
+          <button class="tab-btn" data-tab="tab-ocean">🌊 Oceans</button>
+          <button class="tab-btn" data-tab="tab-biodiversity">🦋 Biodiversity</button>
+        </div>
+
+        <div id="tab-ice" class="tab-content active">
+          <div class="info-block">
+            <div class="info-visual">🧊</div>
+            <div class="info-content">
+              <h3>Melting ice is reshaping our world</h3>
+              <p>The Arctic is warming nearly four times faster than the global average. Arctic sea ice extent is
+                declining at roughly 13% per decade, and the Greenland and Antarctic ice sheets are losing mass at
+                accelerating rates.</p>
+              <p>This meltwater, combined with thermal expansion of warming oceans, is driving sea level rise that
+                threatens hundreds of millions of coastal residents worldwide.</p>
+              <ul class="fact-list">
+                <li>Arctic sea ice minimum extent has declined ~13% per decade since 1979</li>
+                <li>Greenland lost ~280 billion tonnes of ice per year from 2006–2018</li>
+                <li>Sea levels could rise 0.3–1m by 2100 under current trajectories</li>
+                <li>Low-lying nations like Tuvalu, Kiribati, and Bangladesh face existential risk</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-extreme" class="tab-content">
+          <div class="info-block">
+            <div class="info-visual">🌪️</div>
+            <div class="info-content">
+              <h3>Extreme weather is intensifying</h3>
+              <p>Climate change is loading the dice for more frequent and intense extreme weather events. This doesn't
+                mean every extreme event is caused by climate change, but a warmer atmosphere holds more energy and
+                moisture.</p>
+              <ul class="fact-list">
+                <li>Heat waves are more frequent, longer, and more intense</li>
+                <li>Heavy rainfall events have intensified across most of the globe</li>
+                <li>Wildfires have increased in frequency and intensity since the 1980s</li>
+                <li>The proportion of Category 4–5 hurricanes is increasing</li>
+                <li>Economic losses from climate-related disasters exceeded $300bn in 2022</li>
+              </ul>
+              <div class="callout warning">
+                <p><strong>Attribution science</strong> has advanced significantly — scientists can now quantify how
+                  much more likely a specific event was made by human-caused climate change.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-ocean" class="tab-content">
+          <div class="info-block">
+            <div class="info-visual">🌊</div>
+            <div class="info-content">
+              <h3>Our oceans are in distress</h3>
+              <p>The ocean absorbs around 90% of the excess heat trapped by greenhouse gases, and roughly 25–30% of all
+                CO₂ emissions. This is protecting us from worse warming — but at a significant cost.</p>
+              <ul class="fact-list">
+                <li>Ocean surface temperatures hit record highs in 2023</li>
+                <li>Ocean acidity has increased by about 30% since pre-industrial times</li>
+                <li>Coral bleaching events are now 5× more frequent than in the 1980s</li>
+                <li>The Great Barrier Reef experienced mass bleaching 6 times since 1998</li>
+                <li>Marine heatwaves are increasing in frequency, intensity, and duration</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-biodiversity" class="tab-content">
+          <div class="info-block">
+            <div class="info-visual">🦋</div>
+            <div class="info-content">
+              <h3>Biodiversity is under unprecedented pressure</h3>
+              <p>Climate change is now considered one of the top five drivers of biodiversity loss worldwide. As
+                habitats shift or disappear, species that cannot adapt quickly enough face extinction.</p>
+              <ul class="fact-list">
+                <li>Up to 1 million species face extinction, many within decades</li>
+                <li>Species are moving poleward and to higher altitudes on average</li>
+                <li>Insect populations have declined by 25–45% in many regions</li>
+                <li>Coral reefs could virtually disappear at 2°C of warming</li>
+                <li>Phenological mismatches (flowers blooming before pollinators arrive) are increasing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-dark">
+      <div style="max-width:600px;margin:0 auto;text-align:center;">
+        <div class="section-eyebrow" style="color:var(--sage);">Take Action</div>
+        <h2 class="section-title">Learn more or share your voice</h2>
+        <p class="section-subtitle">Dive deeper into the causes and solutions, or take the 8-minute survey to add your
+          perspective to our global dataset.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem;">
+          <a href="causes.html" class="btn-secondary"
+            style="color:var(--mist);border-color:rgba(184,212,168,0.3);">Explore causes →</a>
+          <a href="survey-1.html" class="btn-primary">Take the survey →</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand" style="margin-bottom:0.75rem;">
+          <div class="logo-mark">🌍</div>
+          <span style="font-family:'Fraunces',serif;font-size:1.1rem;font-weight:700;color:var(--sky);">Climate
+            Pulse</span>
+        </div>
+        <p>Open research mapping global climate change awareness.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Survey</h4>
+        <ul>
+          <li><a href="survey-1.html">Start Survey</a></li>
+          <li><a href="results.html">Live Results</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="awareness.html">Climate Facts</a></li>
+          <li><a href="causes.html">Causes</a></li>
+          <li><a href="impacts.html">Impacts</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Data</h4>
+        <ul>
+          <li><a href="results.html">Live Results</a></li>
+          <li><a href="https://github.com">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2024 Climate Pulse · MIT Licence</span><span>Built with 🌱</span></div>
+  </footer>
+
+  <script src="../survey.js"></script>
+  <script>
+    // Build temperature anomaly bar chart
+    document.addEventListener('DOMContentLoaded', () => {
+      const tempData = [
+        { year: '1980', val: 0.26 }, { year: '1982', val: 0.12 }, { year: '1984', val: 0.16 },
+        { year: '1986', val: 0.18 }, { year: '1988', val: 0.38 }, { year: '1990', val: 0.44 },
+        { year: '1992', val: 0.23 }, { year: '1994', val: 0.31 }, { year: '1996', val: 0.33 },
+        { year: '1998', val: 0.61 }, { year: '2000', val: 0.42 }, { year: '2002', val: 0.63 },
+        { year: '2004', val: 0.54 }, { year: '2006', val: 0.61 }, { year: '2008', val: 0.54 },
+        { year: '2010', val: 0.72 }, { year: '2012', val: 0.64 }, { year: '2014', val: 0.75 },
+        { year: '2016', val: 1.01 }, { year: '2018', val: 0.83 }, { year: '2020', val: 1.02 },
+        { year: '2021', val: 0.85 }, { year: '2022', val: 0.89 }, { year: '2023', val: 1.45 }
+      ];
+
+      const chart = document.getElementById('temp-chart');
+      const maxVal = Math.max(...tempData.map(d => d.val));
+
+      tempData.forEach(d => {
+        const pct = (d.val / (maxVal * 1.1)) * 100;
+        const hue = Math.round(120 - (d.val / maxVal) * 120);
+        const col = `hsl(${hue}, 70%, 40%)`;
+        chart.innerHTML += `
+      <div class="bar-col">
+        <div class="bar" data-height="${pct}" data-val="${d.val}°C" style="background:${col}"></div>
+        <div class="bar-year">${d.year}</div>
+      </div>`;
+      });
+
+      initBarCharts();
+      initCounters();
+      initTabs();
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey — Beliefs & Attitudes · Climate Pulse</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+  <div class="loading-overlay hidden">
+    <div class="spinner"></div>
+    <p class="loading-text">Saving…</p>
+  </div>
+  <nav class="global-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="logo-mark">🌍</div><span>Climate Pulse</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../pages/awareness.html">Climate Facts</a></li>
+      <li><a href="../pages/solutions.html">Solutions</a></li>
+    </ul>
+  </nav>
+  <div class="survey-progress-bar">
+    <div class="survey-progress-fill" style="width:40%"></div>
+  </div>
+
+  <div class="page-wrapper">
+    <div class="survey-container">
+      <div class="survey-header">
+        <div class="survey-step-badge">Step 3 of 5 · Beliefs & Attitudes</div>
+        <h2>What do <em>you believe?</em></h2>
+        <p>Tell us your honest views on climate change. These are your personal beliefs — there are no correct answers.
+        </p>
+      </div>
+
+      <form class="survey-form" id="survey-form-3" novalidate>
+
+        <!-- Q1: Is climate change real? -->
+        <div class="q-card" data-required="climate_real">
+          <div class="q-number">Q1 / 5</div>
+          <div class="q-label">Do you believe climate change is occurring? <span class="q-required">*</span></div>
+          <div class="options-grid" data-required="climate_real">
+            <div class="option-item"><input type="radio" name="climate_real" id="cr_a" value="yes_definitely"><label
+                for="cr_a"><span class="option-check"></span> Yes, definitely — the evidence is overwhelming</label>
+            </div>
+            <div class="option-item"><input type="radio" name="climate_real" id="cr_b" value="yes_probably"><label
+                for="cr_b"><span class="option-check"></span> Yes, probably — I lean towards believing it</label></div>
+            <div class="option-item"><input type="radio" name="climate_real" id="cr_c" value="unsure"><label
+                for="cr_c"><span class="option-check"></span> I'm not sure / I have mixed views</label></div>
+            <div class="option-item"><input type="radio" name="climate_real" id="cr_d" value="no_probably"><label
+                for="cr_d"><span class="option-check"></span> No, probably not — I'm sceptical</label></div>
+            <div class="option-item"><input type="radio" name="climate_real" id="cr_e" value="no_definitely"><label
+                for="cr_e"><span class="option-check"></span> No, definitely not — I think it's exaggerated or
+                false</label></div>
+          </div>
+        </div>
+
+        <!-- Q2: Human-caused? -->
+        <div class="q-card" data-required="climate_human_caused">
+          <div class="q-number">Q2 / 5</div>
+          <div class="q-label">If climate change is happening, what do you think is the main cause? <span
+              class="q-required">*</span></div>
+          <div class="options-grid" data-required="climate_human_caused">
+            <div class="option-item"><input type="radio" name="climate_human_caused" id="hc_a"
+                value="mostly_human"><label for="hc_a"><span class="option-check"></span> Mostly human activities
+                (burning fossil fuels, deforestation, etc.)</label></div>
+            <div class="option-item"><input type="radio" name="climate_human_caused" id="hc_b"
+                value="partly_human"><label for="hc_b"><span class="option-check"></span> Partly human, partly natural
+                variation</label></div>
+            <div class="option-item"><input type="radio" name="climate_human_caused" id="hc_c"
+                value="mostly_natural"><label for="hc_c"><span class="option-check"></span> Mostly natural variation
+                (solar cycles, volcanic activity)</label></div>
+            <div class="option-item"><input type="radio" name="climate_human_caused" id="hc_d"
+                value="not_happening"><label for="hc_d"><span class="option-check"></span> I don't think climate change
+                is happening</label></div>
+            <div class="option-item"><input type="radio" name="climate_human_caused" id="hc_e" value="unsure"><label
+                for="hc_e"><span class="option-check"></span> I'm not sure</label></div>
+          </div>
+        </div>
+
+        <!-- Q3: Urgency slider -->
+        <div class="q-card" data-required="urgency_level">
+          <div class="q-number">Q3 / 5</div>
+          <div class="q-label">On a scale of 1–10, how urgent do you think the climate crisis is? <span
+              class="q-required">*</span></div>
+          <div class="q-hint">1 = No urgency at all · 10 = Existential emergency requiring immediate action</div>
+          <div class="range-container">
+            <div style="text-align:center; margin-bottom:1rem;">
+              <div class="range-value-display"><span class="range-val">5</span><span>/10</span></div>
+            </div>
+            <input type="range" name="urgency_level" min="1" max="10" value="5" step="1">
+            <div
+              style="display:flex; justify-content:space-between; font-size:0.72rem; color:var(--text-muted); margin-top:0.5rem;">
+              <span>Not urgent</span>
+              <span>Existential crisis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q4: Personal concern -->
+        <div class="q-card" data-required="personal_concern">
+          <div class="q-number">Q4 / 5</div>
+          <div class="q-label">How personally concerned are you about climate change? <span class="q-required">*</span>
+          </div>
+          <div class="likert-labels"><span>Not concerned</span><span>Extremely concerned</span></div>
+          <div class="likert-scale" data-required="personal_concern">
+            <div class="likert-item"><input type="radio" name="personal_concern" id="pc_1" value="1"><label
+                for="pc_1">1</label></div>
+            <div class="likert-item"><input type="radio" name="personal_concern" id="pc_2" value="2"><label
+                for="pc_2">2</label></div>
+            <div class="likert-item"><input type="radio" name="personal_concern" id="pc_3" value="3"><label
+                for="pc_3">3</label></div>
+            <div class="likert-item"><input type="radio" name="personal_concern" id="pc_4" value="4"><label
+                for="pc_4">4</label></div>
+            <div class="likert-item"><input type="radio" name="personal_concern" id="pc_5" value="5"><label
+                for="pc_5">5</label></div>
+            <div class="likert-item"><input type="radio" name="personal_concern" id="pc_6" value="6"><label
+                for="pc_6">6</label></div>
+            <div class="likert-item"><input type="radio" name="personal_concern" id="pc_7" value="7"><label
+                for="pc_7">7</label></div>
+          </div>
+        </div>
+
+        <!-- Q5: Future worry -->
+        <div class="q-card">
+          <div class="q-number">Q5 / 5</div>
+          <div class="q-label">How worried are you about the impact of climate change on your personal future? </div>
+          <div class="options-grid">
+            <div class="option-item"><input type="radio" name="future_worry" id="fw_a" value="not_at_all"><label
+                for="fw_a"><span class="option-check"></span> Not worried at all — it won't affect me personally</label>
+            </div>
+            <div class="option-item"><input type="radio" name="future_worry" id="fw_b" value="slightly"><label
+                for="fw_b"><span class="option-check"></span> Slightly worried</label></div>
+            <div class="option-item"><input type="radio" name="future_worry" id="fw_c" value="moderately"><label
+                for="fw_c"><span class="option-check"></span> Moderately worried</label></div>
+            <div class="option-item"><input type="radio" name="future_worry" id="fw_d" value="very"><label
+                for="fw_d"><span class="option-check"></span> Very worried</label></div>
+            <div class="option-item"><input type="radio" name="future_worry" id="fw_e" value="extremely"><label
+                for="fw_e"><span class="option-check"></span> Extremely worried — it keeps me up at night</label></div>
+          </div>
+        </div>
+
+        <div class="survey-nav">
+          <a href="survey-2.html" class="btn-nav-prev">← Back</a>
+          <button type="button" class="btn-nav-next" id="next-btn">Continue to Page 4 <svg width="14" height="14"
+              viewBox="0 0 14 14" fill="none">
+              <path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg></button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../survey.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      SurveyState.load();
+      SurveyState.setPage(3);
+      const form = document.getElementById('survey-form-3');
+      FormUtils.restoreValues(form, SurveyState.data);
+      document.getElementById('next-btn').addEventListener('click', () => {
+        if (FormUtils.validatePage(form)) {
+          const data = FormUtils.collectPage(form);
+          Object.entries(data).forEach(([k, v]) => SurveyState.set(k, v));
+          window.location.href = 'survey-4.html';
+        }
+      });
+      document.querySelectorAll('.q-card').forEach(c => c.addEventListener('change', () => c.classList.remove('error')));
+    });
+    const s = document.createElement('style');
+    s.textContent = `.q-card.error{border-color:var(--coral)!important;box-shadow:0 0 0 4px rgba(230,57,70,0.08)}.q-card.error .q-label{color:var(--coral)}`;
+    document.head.appendChild(s);
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey — About You · Climate Pulse</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+
+  <div class="loading-overlay hidden">
+    <div class="spinner"></div>
+    <p class="loading-text">Saving…</p>
+  </div>
+
+  <nav class="global-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="logo-mark">🌍</div>
+      <span>Climate Pulse</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../pages/awareness.html">Climate Facts</a></li>
+      <li><a href="../pages/causes.html">Causes</a></li>
+      <li><a href="../pages/impacts.html">Impacts</a></li>
+      <li><a href="../pages/solutions.html">Solutions</a></li>
+    </ul>
+  </nav>
+
+  <div class="survey-progress-bar">
+    <div class="survey-progress-fill" style="width: 0%"></div>
+  </div>
+
+  <div class="page-wrapper">
+    <div class="survey-container">
+
+      <div class="survey-header">
+        <div class="survey-step-badge">Step 1 of 5</div>
+        <h2>Tell us a little about yourself</h2>
+        <p>Your personal information is never stored — only anonymous, aggregated data is used for research.</p>
+      </div>
+
+      <form class="survey-form" id="survey-form-1" novalidate>
+
+        <!-- Q1: Age -->
+        <div class="q-card" data-required="age_group">
+          <div class="q-number">Q1 / 5</div>
+          <div class="q-label">What is your age group? <span class="q-required">*</span></div>
+          <div class="options-grid cols-2" data-required="age_group">
+            <div class="option-item">
+              <input type="radio" name="age_group" id="age_a" value="under_18">
+              <label for="age_a"><span class="option-check"></span> Under 18</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="age_group" id="age_b" value="18_24">
+              <label for="age_b"><span class="option-check"></span> 18 – 24</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="age_group" id="age_c" value="25_34">
+              <label for="age_c"><span class="option-check"></span> 25 – 34</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="age_group" id="age_d" value="35_44">
+              <label for="age_d"><span class="option-check"></span> 35 – 44</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="age_group" id="age_e" value="45_54">
+              <label for="age_e"><span class="option-check"></span> 45 – 54</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="age_group" id="age_f" value="55_64">
+              <label for="age_f"><span class="option-check"></span> 55 – 64</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="age_group" id="age_g" value="65_plus">
+              <label for="age_g"><span class="option-check"></span> 65 or older</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="age_group" id="age_h" value="prefer_not">
+              <label for="age_h"><span class="option-check"></span> Prefer not to say</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q2: Gender -->
+        <div class="q-card">
+          <div class="q-number">Q2 / 5</div>
+          <div class="q-label">How do you identify?</div>
+          <div class="options-grid cols-2">
+            <div class="option-item">
+              <input type="radio" name="gender" id="gen_a" value="woman">
+              <label for="gen_a"><span class="option-check"></span> Woman</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="gender" id="gen_b" value="man">
+              <label for="gen_b"><span class="option-check"></span> Man</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="gender" id="gen_c" value="non_binary">
+              <label for="gen_c"><span class="option-check"></span> Non-binary</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="gender" id="gen_d" value="self_describe">
+              <label for="gen_d"><span class="option-check"></span> Self-describe</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="gender" id="gen_e" value="prefer_not">
+              <label for="gen_e"><span class="option-check"></span> Prefer not to say</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q3: Country -->
+        <div class="q-card">
+          <div class="q-number">Q3 / 5</div>
+          <div class="q-label">Which country do you currently live in? <span class="q-required">*</span></div>
+          <select name="country" id="country" data-required="country">
+            <option value="" disabled selected>Select your country…</option>
+            <option>Afghanistan</option>
+            <option>Albania</option>
+            <option>Algeria</option>
+            <option>Andorra</option>
+            <option>Angola</option>
+            <option>Argentina</option>
+            <option>Armenia</option>
+            <option>Australia</option>
+            <option>Austria</option>
+            <option>Azerbaijan</option>
+            <option>Bahamas</option>
+            <option>Bahrain</option>
+            <option>Bangladesh</option>
+            <option>Belarus</option>
+            <option>Belgium</option>
+            <option>Belize</option>
+            <option>Benin</option>
+            <option>Bhutan</option>
+            <option>Bolivia</option>
+            <option>Bosnia and Herzegovina</option>
+            <option>Botswana</option>
+            <option>Brazil</option>
+            <option>Brunei</option>
+            <option>Bulgaria</option>
+            <option>Burkina Faso</option>
+            <option>Burundi</option>
+            <option>Cambodia</option>
+            <option>Cameroon</option>
+            <option>Canada</option>
+            <option>Chad</option>
+            <option>Chile</option>
+            <option>China</option>
+            <option>Colombia</option>
+            <option>Congo</option>
+            <option>Costa Rica</option>
+            <option>Croatia</option>
+            <option>Cuba</option>
+            <option>Cyprus</option>
+            <option>Czech Republic</option>
+            <option>Denmark</option>
+            <option>Ecuador</option>
+            <option>Egypt</option>
+            <option>El Salvador</option>
+            <option>Ethiopia</option>
+            <option>Finland</option>
+            <option>France</option>
+            <option>Georgia</option>
+            <option>Germany</option>
+            <option>Ghana</option>
+            <option>Greece</option>
+            <option>Guatemala</option>
+            <option>Haiti</option>
+            <option>Honduras</option>
+            <option>Hungary</option>
+            <option>India</option>
+            <option>Indonesia</option>
+            <option>Iran</option>
+            <option>Iraq</option>
+            <option>Ireland</option>
+            <option>Israel</option>
+            <option>Italy</option>
+            <option>Jamaica</option>
+            <option>Japan</option>
+            <option>Jordan</option>
+            <option>Kazakhstan</option>
+            <option>Kenya</option>
+            <option>Kuwait</option>
+            <option>Laos</option>
+            <option>Latvia</option>
+            <option>Lebanon</option>
+            <option>Libya</option>
+            <option>Lithuania</option>
+            <option>Luxembourg</option>
+            <option>Madagascar</option>
+            <option>Malaysia</option>
+            <option>Mali</option>
+            <option>Malta</option>
+            <option>Mexico</option>
+            <option>Moldova</option>
+            <option>Mongolia</option>
+            <option>Morocco</option>
+            <option>Mozambique</option>
+            <option>Myanmar</option>
+            <option>Nepal</option>
+            <option>Netherlands</option>
+            <option>New Zealand</option>
+            <option>Nicaragua</option>
+            <option>Nigeria</option>
+            <option>North Korea</option>
+            <option>Norway</option>
+            <option>Pakistan</option>
+            <option>Palestine</option>
+            <option>Panama</option>
+            <option>Paraguay</option>
+            <option>Peru</option>
+            <option>Philippines</option>
+            <option>Poland</option>
+            <option>Portugal</option>
+            <option>Qatar</option>
+            <option>Romania</option>
+            <option>Russia</option>
+            <option>Rwanda</option>
+            <option>Saudi Arabia</option>
+            <option>Senegal</option>
+            <option>Serbia</option>
+            <option>Singapore</option>
+            <option>Slovakia</option>
+            <option>Somalia</option>
+            <option>South Africa</option>
+            <option>South Korea</option>
+            <option>South Sudan</option>
+            <option>Spain</option>
+            <option>Sri Lanka</option>
+            <option>Sudan</option>
+            <option>Sweden</option>
+            <option>Switzerland</option>
+            <option>Syria</option>
+            <option>Taiwan</option>
+            <option>Tanzania</option>
+            <option>Thailand</option>
+            <option>Tunisia</option>
+            <option>Turkey</option>
+            <option>Uganda</option>
+            <option>Ukraine</option>
+            <option>United Arab Emirates</option>
+            <option>United Kingdom</option>
+            <option>United States</option>
+            <option>Uruguay</option>
+            <option>Uzbekistan</option>
+            <option>Venezuela</option>
+            <option>Vietnam</option>
+            <option>Yemen</option>
+            <option>Zambia</option>
+            <option>Zimbabwe</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <!-- Q4: Education -->
+        <div class="q-card">
+          <div class="q-number">Q4 / 5</div>
+          <div class="q-label">What is your highest level of education?</div>
+          <div class="options-grid">
+            <div class="option-item">
+              <input type="radio" name="education" id="edu_a" value="no_formal">
+              <label for="edu_a"><span class="option-check"></span> No formal education</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="education" id="edu_b" value="secondary">
+              <label for="edu_b"><span class="option-check"></span> Secondary / high school</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="education" id="edu_c" value="vocational">
+              <label for="edu_c"><span class="option-check"></span> Vocational / trade certificate</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="education" id="edu_d" value="bachelors">
+              <label for="edu_d"><span class="option-check"></span> Bachelor's degree</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="education" id="edu_e" value="postgraduate">
+              <label for="edu_e"><span class="option-check"></span> Postgraduate degree (Masters / PhD)</label>
+            </div>
+            <div class="option-item">
+              <input type="radio" name="education" id="edu_f" value="prefer_not">
+              <label for="edu_f"><span class="option-check"></span> Prefer not to say</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q5: Occupation -->
+        <div class="q-card">
+          <div class="q-number">Q5 / 5</div>
+          <div class="q-label">Which best describes your current occupation?</div>
+          <select name="occupation">
+            <option value="" disabled selected>Select your occupation…</option>
+            <option value="student">Student</option>
+            <option value="employed_private">Employed — private sector</option>
+            <option value="employed_public">Employed — public / government</option>
+            <option value="self_employed">Self-employed / entrepreneur</option>
+            <option value="farmer">Farmer / agricultural worker</option>
+            <option value="academic">Academic / researcher / scientist</option>
+            <option value="healthcare">Healthcare professional</option>
+            <option value="ngo">NGO / non-profit worker</option>
+            <option value="unemployed">Unemployed / seeking work</option>
+            <option value="retired">Retired</option>
+            <option value="homemaker">Homemaker / caregiver</option>
+            <option value="other">Other</option>
+            <option value="prefer_not">Prefer not to say</option>
+          </select>
+        </div>
+
+        <!-- NAV -->
+        <div class="survey-nav">
+          <a href="../index.html" class="btn-nav-prev">
+            ← Back to home
+          </a>
+          <button type="button" class="btn-nav-next" id="next-btn">
+            Continue to Section 2
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-bottom" style="padding-top: 1.5rem; margin-top: 0; border-top: 1px solid rgba(184,212,168,0.1);">
+      <span>© 2024 Climate Pulse · Your responses are anonymous</span>
+      <span style="display:flex;gap:1rem;">
+        <a href="survey-2.html" style="color:rgba(184,212,168,0.45); text-decoration:none; font-size:0.78rem;">Skip to
+          page 2 →</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="../survey.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      SurveyState.load();
+      SurveyState.setPage(1);
+
+      // Restore saved values
+      const form = document.getElementById('survey-form-1');
+      FormUtils.restoreValues(form, SurveyState.data);
+
+      document.getElementById('next-btn').addEventListener('click', () => {
+        if (FormUtils.validatePage(form)) {
+          const data = FormUtils.collectPage(form);
+          Object.entries(data).forEach(([k, v]) => SurveyState.set(k, v));
+          window.location.href = 'survey-2.html';
+        }
+      });
+
+      // Error state visual feedback
+      document.querySelectorAll('.q-card[data-required]').forEach(card => {
+        card.addEventListener('change', () => card.classList.remove('error'));
+        card.addEventListener('input', () => card.classList.remove('error'));
+      });
+    });
+
+    // Add error styling
+    const style = document.createElement('style');
+    style.textContent = `.q-card.error { border-color: var(--coral) !important; box-shadow: 0 0 0 4px rgba(230,57,70,0.08); } .q-card.error .q-label { color: var(--coral); }`;
+    document.head.appendChild(style);
+  </script>
+</body>
+
+</html>

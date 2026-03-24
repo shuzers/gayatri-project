@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey — Policy & Action · Climate Pulse</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+  <div class="loading-overlay hidden">
+    <div class="spinner"></div>
+    <p class="loading-text">Submitting your response…</p>
+  </div>
+  <nav class="global-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="logo-mark">🌍</div><span>Climate Pulse</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../pages/awareness.html">Climate Facts</a></li>
+      <li><a href="../pages/solutions.html">Solutions</a></li>
+    </ul>
+  </nav>
+  <div class="survey-progress-bar">
+    <div class="survey-progress-fill" style="width:80%"></div>
+  </div>
+
+  <div class="page-wrapper">
+    <div class="survey-container">
+      <div class="survey-header">
+        <div class="survey-step-badge">Step 5 of 5 · Policy & Action</div>
+        <h2>Last step — what should <em>change?</em></h2>
+        <p>The final section asks about policy preferences and what you think will make the biggest difference. You're
+          nearly done!</p>
+      </div>
+
+      <form class="survey-form" id="survey-form-5" novalidate>
+
+        <!-- Q1: Policy support matrix -->
+        <div class="q-card">
+          <div class="q-number">Q1 / 4</div>
+          <div class="q-label">To what extent do you support each of the following policies?</div>
+          <div class="q-hint">Rate each one from 1 (Strongly oppose) to 5 (Strongly support)</div>
+          <div style="display:flex;flex-direction:column;gap:1.25rem;margin-top:1rem;">
+
+            <div class="policy-row" id="pr-carbon_tax">
+              <div style="font-size:0.9rem;font-weight:600;color:var(--earth);margin-bottom:0.6rem;">💰 Carbon pricing /
+                carbon tax on fossil fuels</div>
+              <div class="likert-scale">
+                <div class="likert-item"><input type="radio" name="policy_carbon_tax" id="pct_1" value="1"><label
+                    for="pct_1">1</label></div>
+                <div class="likert-item"><input type="radio" name="policy_carbon_tax" id="pct_2" value="2"><label
+                    for="pct_2">2</label></div>
+                <div class="likert-item"><input type="radio" name="policy_carbon_tax" id="pct_3" value="3"><label
+                    for="pct_3">3</label></div>
+                <div class="likert-item"><input type="radio" name="policy_carbon_tax" id="pct_4" value="4"><label
+                    for="pct_4">4</label></div>
+                <div class="likert-item"><input type="radio" name="policy_carbon_tax" id="pct_5" value="5"><label
+                    for="pct_5">5</label></div>
+              </div>
+            </div>
+
+            <div class="policy-row" id="pr-renewable_investment">
+              <div style="font-size:0.9rem;font-weight:600;color:var(--earth);margin-bottom:0.6rem;">☀️ Major government
+                investment in renewables</div>
+              <div class="likert-scale">
+                <div class="likert-item"><input type="radio" name="policy_renewable_investment" id="pri_1"
+                    value="1"><label for="pri_1">1</label></div>
+                <div class="likert-item"><input type="radio" name="policy_renewable_investment" id="pri_2"
+                    value="2"><label for="pri_2">2</label></div>
+                <div class="likert-item"><input type="radio" name="policy_renewable_investment" id="pri_3"
+                    value="3"><label for="pri_3">3</label></div>
+                <div class="likert-item"><input type="radio" name="policy_renewable_investment" id="pri_4"
+                    value="4"><label for="pri_4">4</label></div>
+                <div class="likert-item"><input type="radio" name="policy_renewable_investment" id="pri_5"
+                    value="5"><label for="pri_5">5</label></div>
+              </div>
+            </div>
+
+            <div class="policy-row" id="pr-ban_petrol">
+              <div style="font-size:0.9rem;font-weight:600;color:var(--earth);margin-bottom:0.6rem;">🚗 Ban on new
+                petrol/diesel cars by 2035</div>
+              <div class="likert-scale">
+                <div class="likert-item"><input type="radio" name="policy_ban_petrol_cars" id="pbp_1" value="1"><label
+                    for="pbp_1">1</label></div>
+                <div class="likert-item"><input type="radio" name="policy_ban_petrol_cars" id="pbp_2" value="2"><label
+                    for="pbp_2">2</label></div>
+                <div class="likert-item"><input type="radio" name="policy_ban_petrol_cars" id="pbp_3" value="3"><label
+                    for="pbp_3">3</label></div>
+                <div class="likert-item"><input type="radio" name="policy_ban_petrol_cars" id="pbp_4" value="4"><label
+                    for="pbp_4">4</label></div>
+                <div class="likert-item"><input type="radio" name="policy_ban_petrol_cars" id="pbp_5" value="5"><label
+                    for="pbp_5">5</label></div>
+              </div>
+            </div>
+
+            <div class="policy-row" id="pr-meat_tax">
+              <div style="font-size:0.9rem;font-weight:600;color:var(--earth);margin-bottom:0.6rem;">🥩 Higher taxes on
+                meat products</div>
+              <div class="likert-scale">
+                <div class="likert-item"><input type="radio" name="policy_meat_tax" id="pmt_1" value="1"><label
+                    for="pmt_1">1</label></div>
+                <div class="likert-item"><input type="radio" name="policy_meat_tax" id="pmt_2" value="2"><label
+                    for="pmt_2">2</label></div>
+                <div class="likert-item"><input type="radio" name="policy_meat_tax" id="pmt_3" value="3"><label
+                    for="pmt_3">3</label></div>
+                <div class="likert-item"><input type="radio" name="policy_meat_tax" id="pmt_4" value="4"><label
+                    for="pmt_4">4</label></div>
+                <div class="likert-item"><input type="radio" name="policy_meat_tax" id="pmt_5" value="5"><label
+                    for="pmt_5">5</label></div>
+              </div>
+            </div>
+
+            <div class="policy-row" id="pr-nuclear">
+              <div style="font-size:0.9rem;font-weight:600;color:var(--earth);margin-bottom:0.6rem;">⚛️ Expanding
+                nuclear energy as a low-carbon source</div>
+              <div class="likert-scale">
+                <div class="likert-item"><input type="radio" name="policy_nuclear" id="pn_1" value="1"><label
+                    for="pn_1">1</label></div>
+                <div class="likert-item"><input type="radio" name="policy_nuclear" id="pn_2" value="2"><label
+                    for="pn_2">2</label></div>
+                <div class="likert-item"><input type="radio" name="policy_nuclear" id="pn_3" value="3"><label
+                    for="pn_3">3</label></div>
+                <div class="likert-item"><input type="radio" name="policy_nuclear" id="pn_4" value="4"><label
+                    for="pn_4">4</label></div>
+                <div class="likert-item"><input type="radio" name="policy_nuclear" id="pn_5" value="5"><label
+                    for="pn_5">5</label></div>
+              </div>
+            </div>
+
+          </div>
+          <div class="likert-labels" style="margin-top:0.75rem;"><span>1 = Strongly oppose</span><span>5 = Strongly
+              support</span></div>
+        </div>
+
+        <!-- Q2: Biggest solution -->
+        <div class="q-card" data-required="biggest_solution">
+          <div class="q-number">Q2 / 4</div>
+          <div class="q-label">What do you think is the single most important solution to climate change? <span
+              class="q-required">*</span></div>
+          <div class="options-grid" data-required="biggest_solution">
+            <div class="option-item"><input type="radio" name="biggest_solution" id="bs_a"
+                value="renewable_energy"><label for="bs_a"><span class="option-check"></span> ☀️ Rapid transition to
+                renewable energy</label></div>
+            <div class="option-item"><input type="radio" name="biggest_solution" id="bs_b"
+                value="plant_based_diets"><label for="bs_b"><span class="option-check"></span> 🌱 Widespread adoption of
+                plant-based diets</label></div>
+            <div class="option-item"><input type="radio" name="biggest_solution" id="bs_c" value="reforestation"><label
+                for="bs_c"><span class="option-check"></span> 🌳 Reforestation and ecosystem restoration</label></div>
+            <div class="option-item"><input type="radio" name="biggest_solution" id="bs_d" value="technology"><label
+                for="bs_d"><span class="option-check"></span> 🔬 New technology (carbon capture, green hydrogen)</label>
+            </div>
+            <div class="option-item"><input type="radio" name="biggest_solution" id="bs_e"
+                value="policy_regulation"><label for="bs_e"><span class="option-check"></span> 🏛️ Stronger government
+                policy and regulation</label></div>
+            <div class="option-item"><input type="radio" name="biggest_solution" id="bs_f" value="education"><label
+                for="bs_f"><span class="option-check"></span> 📚 Education and changing public attitudes</label></div>
+            <div class="option-item"><input type="radio" name="biggest_solution" id="bs_g"
+                value="corporate_accountability"><label for="bs_g"><span class="option-check"></span> 🏢 Holding
+                corporations accountable</label></div>
+            <div class="option-item"><input type="radio" name="biggest_solution" id="bs_h"
+                value="international_cooperation"><label for="bs_h"><span class="option-check"></span> 🌐 International
+                cooperation and treaties</label></div>
+          </div>
+        </div>
+
+        <!-- Q3: Government action rating -->
+        <div class="q-card" data-required="government_action_rating">
+          <div class="q-number">Q3 / 4</div>
+          <div class="q-label">How would you rate your government's current response to climate change? <span
+              class="q-required">*</span></div>
+          <div class="options-grid" data-required="government_action_rating">
+            <div class="option-item"><input type="radio" name="government_action_rating" id="gar_a"
+                value="excellent"><label for="gar_a"><span class="option-check"></span> Excellent — they're doing the
+                right things</label></div>
+            <div class="option-item"><input type="radio" name="government_action_rating" id="gar_b" value="good"><label
+                for="gar_b"><span class="option-check"></span> Good — but there's room for improvement</label></div>
+            <div class="option-item"><input type="radio" name="government_action_rating" id="gar_c"
+                value="adequate"><label for="gar_c"><span class="option-check"></span> Adequate — doing the bare
+                minimum</label></div>
+            <div class="option-item"><input type="radio" name="government_action_rating" id="gar_d" value="poor"><label
+                for="gar_d"><span class="option-check"></span> Poor — not nearly enough</label></div>
+            <div class="option-item"><input type="radio" name="government_action_rating" id="gar_e"
+                value="terrible"><label for="gar_e"><span class="option-check"></span> Terrible — they're making things
+                worse</label></div>
+            <div class="option-item"><input type="radio" name="government_action_rating" id="gar_f"
+                value="dont_know"><label for="gar_f"><span class="option-check"></span> I don't know enough to
+                say</label></div>
+          </div>
+        </div>
+
+        <!-- Q4: Final comments -->
+        <div class="q-card">
+          <div class="q-number">Q4 / 4</div>
+          <div class="q-label">Any final thoughts you'd like to share about climate change, this survey, or what gives
+            you hope?</div>
+          <div class="q-hint">Optional — your words may be published anonymously in our report</div>
+          <textarea name="additional_comments"
+            placeholder="e.g. I believe the biggest shift will come from young people demanding change…"
+            rows="5"></textarea>
+        </div>
+
+        <div class="callout">
+          <p><strong>Almost there!</strong> By clicking Submit, you confirm that your responses are your own honest
+            views and agree to them being used anonymously for open research purposes. No personal data is stored.</p>
+        </div>
+
+        <div class="survey-nav">
+          <a href="survey-4.html" class="btn-nav-prev">← Back</a>
+          <button type="button" class="btn-nav-next" id="submit-btn" style="background: var(--forest);">
+            Submit Survey 🌍
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../survey.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      SurveyState.load();
+      SurveyState.setPage(5);
+      const form = document.getElementById('survey-form-5');
+      FormUtils.restoreValues(form, SurveyState.data);
+
+      document.getElementById('submit-btn').addEventListener('click', async () => {
+        if (!FormUtils.validatePage(form)) return;
+
+        const data = FormUtils.collectPage(form);
+        Object.entries(data).forEach(([k, v]) => SurveyState.set(k, v));
+
+        const btn = document.getElementById('submit-btn');
+        btn.disabled = true;
+        btn.textContent = 'Submitting…';
+
+        const result = await Submission.submit(SurveyState.data);
+
+        if (result.ok) {
+          window.location.href = 'results.html?submitted=1';
+        } else {
+          btn.disabled = false;
+          btn.innerHTML = 'Submit Survey 🌍';
+          Toast.show('Something went wrong. Your data has been saved locally. Please try again.', 'error', 6000);
+        }
+      });
+
+      document.querySelectorAll('.q-card').forEach(c => c.addEventListener('change', () => c.classList.remove('error')));
+    });
+    const s = document.createElement('style');
+    s.textContent = `.q-card.error{border-color:var(--coral)!important;box-shadow:0 0 0 4px rgba(230,57,70,0.08)}.q-card.error .q-label{color:var(--coral)}`;
+    document.head.appendChild(s);
+  </script>
+</body>
+
+</html>

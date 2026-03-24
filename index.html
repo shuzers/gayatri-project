@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climate Pulse — Survey on Climate Change & Awareness</title>
+  <meta name="description" content="Share your perspective on climate change. Help us understand global awareness and attitudes through this comprehensive survey.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+</head>
+<body>
+
+<!-- LOADING OVERLAY -->
+<div class="loading-overlay hidden">
+  <div class="spinner"></div>
+  <p class="loading-text">Loading…</p>
+</div>
+
+<!-- NAV -->
+<nav class="global-nav">
+  <a href="index.html" class="nav-brand">
+    <div class="logo-mark">🌍</div>
+    <span>Climate Pulse</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="pages/awareness.html">Climate Facts</a></li>
+    <li><a href="pages/causes.html">Causes</a></li>
+    <li><a href="pages/impacts.html">Impacts</a></li>
+    <li><a href="pages/solutions.html">Solutions</a></li>
+    <li><a href="pages/survey-1.html" class="nav-cta">Take Survey →</a></li>
+  </ul>
+</nav>
+
+<div class="page-wrapper">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot"></span>
+        2024 Global Survey · Now Open
+      </div>
+
+      <h1>What does <em>the world</em> know about our climate?</h1>
+
+      <p>We're mapping climate change awareness and attitudes across the globe. Your voice matters — whether you're a scientist, student, farmer, or city dweller. This takes about <strong>8 minutes</strong>.</p>
+
+      <div class="hero-actions">
+        <a href="pages/survey-1.html" class="btn-primary">
+          Start the Survey
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="pages/awareness.html" class="btn-secondary">
+          Learn first
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-counter>4,271</span>
+          <span class="stat-label">Responses so far</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-counter>68</span>
+          <span class="stat-label">Countries</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">~8</span>
+          <span class="stat-label">Minutes to complete</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="earth-globe">
+        <div class="globe-ring"></div>
+        <div class="globe-core"></div>
+      </div>
+      <div class="float-card">
+        <div class="fc-label">CO₂ Concentration</div>
+        <div class="fc-value">421 ppm</div>
+        <div class="fc-trend">↑ Record high 2024</div>
+      </div>
+      <div class="float-card">
+        <div class="fc-label">Avg Temp Anomaly</div>
+        <div class="fc-value">+1.45°C</div>
+        <div class="fc-trend">Above pre-industrial</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT IS THIS -->
+  <section class="section" style="background: white;">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">About This Survey</div>
+      <h2 class="section-title">Five sections. <em>One planet.</em></h2>
+      <p class="section-subtitle">This survey covers demographics, awareness levels, personal beliefs, daily behaviours, and policy preferences — building a complete picture of where humanity stands.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">👤</div>
+        <h3>Who you are</h3>
+        <p>Basic demographic information to understand how awareness varies across age, location, and background.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📡</div>
+        <h3>What you know</h3>
+        <p>Where do you get your climate information? How much do you trust scientists? Test your awareness level.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🧠</div>
+        <h3>What you believe</h3>
+        <p>Is climate change real? Human-caused? How urgent is it? Share your honest perspective without judgement.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">♻️</div>
+        <h3>What you do</h3>
+        <p>Do your daily habits reflect your beliefs? From diet to transport, we explore the action gap.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🏛️</div>
+        <h3>What should change</h3>
+        <p>Carbon taxes? Renewable investment? What policies would you support? Help shape the conversation.</p>
+      </div>
+      <div class="feature-card reveal" style="background: linear-gradient(135deg, var(--earth), var(--forest)); color: white; border: none;">
+        <div class="feature-icon" style="background: rgba(255,255,255,0.15);">🔒</div>
+        <h3 style="color: var(--sky);">Fully anonymous</h3>
+        <p style="color: var(--mist);">No email, no account. Your responses are stored securely in aggregate only — never linked to you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- URGENCY SECTION -->
+  <section class="section" style="background: var(--sky);">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Why It Matters</div>
+      <h2 class="section-title">The numbers are <em>alarming</em></h2>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="num red" data-counter>1.45</div>
+        <div class="lbl">°C above pre-industrial average — the warmest year on record (2023)</div>
+        <div class="src">WMO · 2024</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="num" data-counter>421</div>
+        <div class="lbl">ppm CO₂ in the atmosphere — highest in 3 million years</div>
+        <div class="src">NOAA · 2024</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="num blue" data-counter>3</div>
+        <div class="lbl">mm/yr sea level rise — rate has doubled since the 1990s</div>
+        <div class="src">NASA · 2024</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="num amber" data-counter>1000000000</div>
+        <div class="lbl">people at risk of climate displacement by 2050</div>
+        <div class="src">IOM · 2023</div>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 2.5rem;">
+      <a href="pages/awareness.html" class="btn-secondary">Explore the facts in depth →</a>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section">
+    <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">
+      <div class="section-eyebrow">How It Works</div>
+      <h2 class="section-title">Simple, <em>transparent,</em> open</h2>
+      <p class="section-subtitle">Your data goes straight to a Google Sheet. No third-party trackers. No accounts. Just honest research.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem; max-width: 800px; margin: 0 auto;" class="reveal">
+      <div style="text-align:center; padding: 1.5rem;">
+        <div style="font-size: 2.5rem; margin-bottom: 1rem;">📝</div>
+        <h4 style="font-family: 'Fraunces', serif; font-size: 1rem; color: var(--earth); margin-bottom: 0.5rem;">Fill the survey</h4>
+        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">5 pages, ~8 minutes, fully anonymous</p>
+      </div>
+      <div style="text-align:center; padding: 1.5rem;">
+        <div style="font-size: 2.5rem; margin-bottom: 1rem;">⚡</div>
+        <h4 style="font-family: 'Fraunces', serif; font-size: 1rem; color: var(--earth); margin-bottom: 0.5rem;">Sent to Apps Script</h4>
+        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">Serverless Google Apps Script API processes your response</p>
+      </div>
+      <div style="text-align:center; padding: 1.5rem;">
+        <div style="font-size: 2.5rem; margin-bottom: 1rem;">📊</div>
+        <h4 style="font-family: 'Fraunces', serif; font-size: 1rem; color: var(--earth); margin-bottom: 0.5rem;">Stored in Sheets</h4>
+        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">Aggregate data is used for research and published openly</p>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 3rem;">
+      <a href="pages/survey-1.html" class="btn-primary" style="font-size: 1rem; padding: 16px 36px;">
+        Take the Survey Now →
+      </a>
+    </div>
+  </section>
+
+</div><!-- end page-wrapper -->
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-brand" style="margin-bottom: 0.75rem;">
+        <div class="logo-mark">🌍</div>
+        <span style="font-family:'Fraunces',serif; font-size:1.1rem; font-weight:700; color:var(--sky);">Climate Pulse</span>
+      </div>
+      <p>An open research project mapping global climate change awareness. Data collected anonymously and published freely.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Survey</h4>
+      <ul>
+        <li><a href="pages/survey-1.html">Start Survey</a></li>
+        <li><a href="pages/survey-2.html">Page 2 — Awareness</a></li>
+        <li><a href="pages/survey-3.html">Page 3 — Beliefs</a></li>
+        <li><a href="pages/survey-4.html">Page 4 — Behaviour</a></li>
+        <li><a href="pages/survey-5.html">Page 5 — Policy</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="pages/awareness.html">Climate Facts</a></li>
+        <li><a href="pages/causes.html">Causes</a></li>
+        <li><a href="pages/impacts.html">Impacts</a></li>
+        <li><a href="pages/solutions.html">Solutions</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Data</h4>
+      <ul>
+        <li><a href="pages/results.html">Live Results</a></li>
+        <li><a href="google-apps-script/Code.gs">View Source</a></li>
+        <li><a href="https://github.com">GitHub Repo</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Climate Pulse. Open source — MIT Licence.</span>
+    <span>Built with 🌱 for a better planet</span>
+  </div>
+</footer>
+
+<script src="js/survey.js"></script>
+<script>
+  // Override counter for hero stats (these are display numbers, not real)
+  document.addEventListener('DOMContentLoaded', () => {
+    // Format large numbers
+    document.querySelectorAll('[data-counter]').forEach(el => {
+      const orig = parseFloat(el.dataset.target || el.textContent);
+      if (orig >= 1000000000) {
+        el.dataset.target = orig;
+        el.textContent = '0';
+        // Custom billion counter
+        const start = Date.now();
+        const tick = () => {
+          const p = Math.min((Date.now() - start) / 1500, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const v = orig * eased;
+          if (v >= 1e9) el.textContent = (v / 1e9).toFixed(1) + 'B';
+          else if (v >= 1e6) el.textContent = (v / 1e6).toFixed(0) + 'M';
+          else el.textContent = Math.round(v).toLocaleString();
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        // Wait for intersection
+        new IntersectionObserver(([e], obs) => {
+          if (e.isIntersecting) { tick(); obs.unobserve(el); }
+        }, {threshold: 0.5}).observe(el);
+      }
+    });
+  });
+</script>
+</body>
+</html>

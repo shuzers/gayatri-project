@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey — Your Behaviour · Climate Pulse</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+  <div class="loading-overlay hidden">
+    <div class="spinner"></div>
+    <p class="loading-text">Saving…</p>
+  </div>
+  <nav class="global-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="logo-mark">🌍</div><span>Climate Pulse</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../pages/awareness.html">Climate Facts</a></li>
+      <li><a href="../pages/solutions.html">Solutions</a></li>
+    </ul>
+  </nav>
+  <div class="survey-progress-bar">
+    <div class="survey-progress-fill" style="width:60%"></div>
+  </div>
+
+  <div class="page-wrapper">
+    <div class="survey-container">
+      <div class="survey-header">
+        <div class="survey-step-badge">Step 4 of 5 · Your Behaviour</div>
+        <h2>What do you actually <em>do?</em></h2>
+        <p>This section explores the "action gap" — the difference between what we believe and how we live. No judgement
+          here.</p>
+      </div>
+
+      <form class="survey-form" id="survey-form-4" novalidate>
+
+        <!-- Q1: Climate-friendly actions -->
+        <div class="q-card">
+          <div class="q-number">Q1 / 4</div>
+          <div class="q-label">Which of the following have you done in the past 12 months to reduce your environmental
+            impact? <span style="font-weight:400;color:var(--text-muted)">(select all that apply)</span></div>
+          <div class="q-hint">Be honest — this data is most useful when accurate</div>
+          <div class="options-grid">
+            <div class="option-item"><input type="checkbox" name="reduced_meat" id="act_a" value="yes"><label
+                for="act_a"><span class="option-check"></span> 🥗 Reduced or eliminated meat consumption</label></div>
+            <div class="option-item"><input type="checkbox" name="uses_public_transport" id="act_b" value="yes"><label
+                for="act_b"><span class="option-check"></span> 🚌 Switched to public transport, cycling, or
+                walking</label></div>
+            <div class="option-item"><input type="checkbox" name="reduced_flights" id="act_c" value="yes"><label
+                for="act_c"><span class="option-check"></span> ✈️ Reduced or avoided flying</label></div>
+            <div class="option-item"><input type="checkbox" name="renewable_energy" id="act_d" value="yes"><label
+                for="act_d"><span class="option-check"></span> ☀️ Switched to renewable energy at home</label></div>
+            <div class="option-item"><input type="checkbox" name="buys_local" id="act_e" value="yes"><label
+                for="act_e"><span class="option-check"></span> 🛒 Bought local / seasonal food regularly</label></div>
+            <div class="option-item"><input type="checkbox" name="reduces_plastic" id="act_f" value="yes"><label
+                for="act_f"><span class="option-check"></span> ♻️ Actively reduced single-use plastic</label></div>
+          </div>
+        </div>
+
+        <!-- Q2: Barriers -->
+        <div class="q-card" data-required="behaviours_barriers">
+          <div class="q-number">Q2 / 4</div>
+          <div class="q-label">What is the biggest barrier stopping you from doing more? <span
+              class="q-required">*</span></div>
+          <div class="options-grid" data-required="behaviours_barriers">
+            <div class="option-item"><input type="radio" name="behaviours_barriers" id="bar_a" value="cost"><label
+                for="bar_a"><span class="option-check"></span> 💸 Cost — sustainable options are too expensive</label>
+            </div>
+            <div class="option-item"><input type="radio" name="behaviours_barriers" id="bar_b"
+                value="convenience"><label for="bar_b"><span class="option-check"></span> ⏱ Convenience — it's too much
+                effort</label></div>
+            <div class="option-item"><input type="radio" name="behaviours_barriers" id="bar_c"
+                value="lack_of_options"><label for="bar_c"><span class="option-check"></span> 🔍 Lack of options
+                available where I live</label></div>
+            <div class="option-item"><input type="radio" name="behaviours_barriers" id="bar_d"
+                value="individual_impact"><label for="bar_d"><span class="option-check"></span> 🤷 Doubt — I don't think
+                individual actions matter</label></div>
+            <div class="option-item"><input type="radio" name="behaviours_barriers" id="bar_e"
+                value="dont_know_how"><label for="bar_e"><span class="option-check"></span> ❓ I don't know how to reduce
+                my impact</label></div>
+            <div class="option-item"><input type="radio" name="behaviours_barriers" id="bar_f"
+                value="not_priority"><label for="bar_f"><span class="option-check"></span> 📋 Other priorities come
+                first</label></div>
+            <div class="option-item"><input type="radio" name="behaviours_barriers" id="bar_g" value="no_barrier"><label
+                for="bar_g"><span class="option-check"></span> ✅ No barrier — I already do as much as I can</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q3: Willingness to pay -->
+        <div class="q-card" data-required="willingness_to_pay">
+          <div class="q-number">Q3 / 4</div>
+          <div class="q-label">How much more would you be willing to pay for a climate-friendly version of a product
+            (e.g. a flight, a meal, a car)? <span class="q-required">*</span></div>
+          <div class="options-grid cols-2" data-required="willingness_to_pay">
+            <div class="option-item"><input type="radio" name="willingness_to_pay" id="wtp_a" value="nothing"><label
+                for="wtp_a"><span class="option-check"></span> Nothing extra</label></div>
+            <div class="option-item"><input type="radio" name="willingness_to_pay" id="wtp_b" value="1_5pct"><label
+                for="wtp_b"><span class="option-check"></span> Up to 5% more</label></div>
+            <div class="option-item"><input type="radio" name="willingness_to_pay" id="wtp_c" value="5_10pct"><label
+                for="wtp_c"><span class="option-check"></span> 5–10% more</label></div>
+            <div class="option-item"><input type="radio" name="willingness_to_pay" id="wtp_d" value="10_25pct"><label
+                for="wtp_d"><span class="option-check"></span> 10–25% more</label></div>
+            <div class="option-item"><input type="radio" name="willingness_to_pay" id="wtp_e" value="25_50pct"><label
+                for="wtp_e"><span class="option-check"></span> 25–50% more</label></div>
+            <div class="option-item"><input type="radio" name="willingness_to_pay" id="wtp_f" value="over_50pct"><label
+                for="wtp_f"><span class="option-check"></span> Over 50% more</label></div>
+          </div>
+        </div>
+
+        <!-- Q4: Open text -->
+        <div class="q-card">
+          <div class="q-number">Q4 / 4</div>
+          <div class="q-label">Is there anything else you'd like to share about your environmental behaviour or
+            challenges?</div>
+          <div class="q-hint">Optional — 2–3 sentences is plenty</div>
+          <textarea name="behaviour_comments"
+            placeholder="e.g. I'd love to use an electric car but there's no charging infrastructure near me…"
+            rows="4"></textarea>
+        </div>
+
+        <div class="survey-nav">
+          <a href="survey-3.html" class="btn-nav-prev">← Back</a>
+          <button type="button" class="btn-nav-next" id="next-btn">Continue to Page 5 <svg width="14" height="14"
+              viewBox="0 0 14 14" fill="none">
+              <path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg></button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../survey.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      SurveyState.load();
+      SurveyState.setPage(4);
+      const form = document.getElementById('survey-form-4');
+      FormUtils.restoreValues(form, SurveyState.data);
+      document.getElementById('next-btn').addEventListener('click', () => {
+        if (FormUtils.validatePage(form)) {
+          const data = FormUtils.collectPage(form);
+          Object.entries(data).forEach(([k, v]) => SurveyState.set(k, v));
+          window.location.href = 'survey-5.html';
+        }
+      });
+      document.querySelectorAll('.q-card').forEach(c => c.addEventListener('change', () => c.classList.remove('error')));
+    });
+    const s = document.createElement('style');
+    s.textContent = `.q-card.error{border-color:var(--coral)!important;box-shadow:0 0 0 4px rgba(230,57,70,0.08)}.q-card.error .q-label{color:var(--coral)}`;
+    document.head.appendChild(s);
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You · Climate Pulse</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+  <nav class="global-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="logo-mark">🌍</div><span>Climate Pulse</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../pages/awareness.html">Climate Facts</a></li>
+      <li><a href="../pages/causes.html">Causes</a></li>
+      <li><a href="../pages/impacts.html">Impacts</a></li>
+      <li><a href="../pages/solutions.html">Solutions</a></li>
+    </ul>
+  </nav>
+  <div class="survey-progress-bar">
+    <div class="survey-progress-fill" style="width:100%"></div>
+  </div>
+
+  <div class="page-wrapper" style="background: var(--sky);">
+    <div class="results-wrap">
+
+      <div class="results-icon">🌍</div>
+
+      <h2>Thank you for your voice!</h2>
+      <p>Your response has been recorded and will contribute to our global research into climate change awareness and
+        action. Every perspective matters — including yours.</p>
+      <p>Results are updated live as responses come in. The full dataset will be published openly when we reach 10,000
+        responses.</p>
+
+      <!-- LIVE STATS PANEL -->
+      <div class="share-block">
+        <h4>📊 Live Survey Stats</h4>
+        <div id="live-stats" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-top:1rem;">
+          <div style="text-align:center;">
+            <div style="font-family:'Fraunces',serif;font-size:1.8rem;font-weight:900;color:var(--earth);"
+              id="stat-total">—</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">Total responses</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-family:'Fraunces',serif;font-size:1.8rem;font-weight:900;color:var(--forest);"
+              id="stat-concern">—</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">Avg concern level</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-family:'Fraunces',serif;font-size:1.8rem;font-weight:900;color:var(--coral);"
+              id="stat-urgency">—</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">Avg urgency /10</div>
+          </div>
+        </div>
+        <p style="font-size:0.78rem;color:var(--text-muted);margin-top:1rem;line-height:1.5;">Stats update in real-time
+          from our Google Sheets database. <a
+            href="https://docs.google.com/spreadsheets/d/1f0DVI6iYh9O6a9tBrHNf1P6VYVb8QPg-xtctSsIkU90/edit"
+            target="_blank" style="color:var(--forest)">View full data →</a></p>
+      </div>
+
+      <!-- SHARE -->
+      <div class="share-block">
+        <h4>📣 Share this survey</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:1rem;line-height:1.55;">Help us reach more
+          people. Every response makes the data richer and more representative.</p>
+        <div class="share-buttons">
+          <button class="share-btn twitter" onclick="shareTwitter()">𝕏 Share on X</button>
+          <button class="share-btn linkedin" onclick="shareLinkedIn()">in Share on LinkedIn</button>
+          <button class="share-btn copy" onclick="copyLink()">🔗 Copy link</button>
+        </div>
+      </div>
+
+      <!-- WHAT'S NEXT -->
+      <div
+        style="background:white;border-radius:16px;padding:2rem;border:1px solid rgba(74,124,63,0.12);margin:2rem 0;text-align:left;">
+        <h4 style="font-family:'Fraunces',serif;font-size:1rem;font-weight:700;color:var(--earth);margin-bottom:1rem;">
+          🌱 What happens next?</h4>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:0.75rem;">
+          <li style="display:flex;gap:10px;font-size:0.88rem;color:var(--text-secondary);">
+            <span style="color:var(--forest);font-weight:700;flex-shrink:0">01</span>
+            Your response is stored anonymously in our Google Sheets database
+          </li>
+          <li style="display:flex;gap:10px;font-size:0.88rem;color:var(--text-secondary);">
+            <span style="color:var(--forest);font-weight:700;flex-shrink:0">02</span>
+            We're targeting 10,000 responses across all continents for statistical significance
+          </li>
+          <li style="display:flex;gap:10px;font-size:0.88rem;color:var(--text-secondary);">
+            <span style="color:var(--forest);font-weight:700;flex-shrink:0">03</span>
+            The full anonymised dataset will be published openly for anyone to use
+          </li>
+          <li style="display:flex;gap:10px;font-size:0.88rem;color:var(--text-secondary);">
+            <span style="color:var(--forest);font-weight:700;flex-shrink:0">04</span>
+            A research report will be published summarising key findings
+          </li>
+        </ul>
+      </div>
+
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem;">
+        <a href="../pages/awareness.html" class="btn-secondary">Explore climate facts</a>
+        <a href="../pages/solutions.html" class="btn-primary">See what you can do →</a>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-bottom" style="padding-top:1.5rem;margin-top:0;border-top:1px solid rgba(184,212,168,0.1);">
+      <span>© 2024 Climate Pulse · Open source research</span>
+      <span style="color:rgba(184,212,168,0.45)">Built for the planet 🌍</span>
+    </div>
+  </footer>
+
+  <script src="../survey.js"></script>
+  <script>
+    const SURVEY_URL = window.location.origin + '/index.html';
+    const SHARE_TEXT = 'I just shared my views on climate change — now it\'s your turn. This 8-minute survey is mapping global climate awareness. Take it here:';
+
+    function shareTwitter() {
+      window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(SHARE_TEXT)}&url=${encodeURIComponent(SURVEY_URL)}`, '_blank');
+    }
+    function shareLinkedIn() {
+      window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(SURVEY_URL)}`, '_blank');
+    }
+    function copyLink() {
+      copyToClipboard(SURVEY_URL);
+    }
+
+    // Fetch live stats
+    async function loadStats() {
+      try {
+        const res = await fetch(`${window.SURVEY_CONFIG?.APPS_SCRIPT_URL}?action=stats`);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data.total) {
+          document.getElementById('stat-total').textContent = data.total.toLocaleString();
+          if (data.personal_concern) document.getElementById('stat-concern').textContent = parseFloat(data.personal_concern).toFixed(1) + '/7';
+          if (data.urgency_level) document.getElementById('stat-urgency').textContent = parseFloat(data.urgency_level).toFixed(1);
+        }
+      } catch (e) {
+        // Stats unavailable — silently fail
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('submitted') === '1') {
+        Toast.show('Survey submitted successfully! Thank you 🌍', 'success', 6000);
+      }
+      loadStats();
+    });
+  </script>
+</body>
+
+</html>
